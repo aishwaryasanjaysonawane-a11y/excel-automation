@@ -8,7 +8,7 @@ A collection of Python scripts that automate the repetitive Excel tasks I used t
 
 ## The Problem
 
-At Hero MotoCorp, I inherited a monthly pricing report that took 40+ hours to compile — pulling from 6 SAP extracts, manual copy-paste, rebuilding pivot tables every time. These scripts solve that class of problem.
+At Hero MotoCorp, monthly reports meant days of pulling SAP extracts, copy-pasting and rebuilding pivot tables by hand. These scripts solve that class of problem.
 
 ## Scripts
 
@@ -58,9 +58,9 @@ pip install pandas openpyxl numpy
 
 These scripts represent the kind of work I actually do. At every company I've worked at — Hero MotoCorp, SKF India, Sedris Vision, smart Europe — a significant chunk of time goes into preparing, cleaning, and formatting data in Excel. 
 
-The manual version of these tasks isn't hard. It's just slow, error-prone, and nobody should have to do it every month. Automating them saved my team ~37 hours per month at Hero MotoCorp.
+The manual version of these tasks isn't hard. It's just slow, error-prone, and nobody should have to do it every month. Automating them turns days of monthly copy-paste into a few commands.
 
 ## Author
 
 **Aishwarya Sonawane**  
-[Portfolio](https://aishwarya-sonawane.github.io/Portfolio/) · [LinkedIn](www.linkedin.com/in/aishwarya-s18)
+[Portfolio](https://aishwarya-sonawane.vercel.app) · [LinkedIn](https://www.linkedin.com/in/aishwarya-s18) · [GitHub](https://github.com/aishwarya-sonawane)
